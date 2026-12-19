@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css" />
+    <title>ShiftSwap</title>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo-img">
+            <div class="logo-text">S</div>
+            <span>ShiftSwap</span>
+        </a>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Графік змін</a></li>
+                <li><a href="employee.html">Працівники</a></li>
+                <li><a href="#">Заміни</a></li>
+                <li><a href="#">Історія</a></li>
+            </ul>
+        </nav>
+        <div class="nav-user-panel">
+            <a href="#" class="nav-username">Артем Кравчук - Адміністратор</a>
+            <button type="button" class="btn-exit">
+                <img src="img/exit.png" class="img-exit" />
+            </button>
+        </div>
+    </header>
+    <div class="hero">
+        <div class="title-name">Графік змін</div>
+        <div class="calendar-panel">
+            <button type="button" class="btn-left"> < </button>
+            <button type="button" class="btn-right"> > </button>
+            <div class="data-calendar"><p>7 грудня - 13 грудня, 2026</p></div>
+            <div class="week-mounth">
+                <span>Тиждень</span>
+                <span>Місяць</span>
+            </div>
+            <button tybe="button" class="Add-change" id="add-shift">+ Додати зміну</button>
+        </div>
+        <div class="div-table">
+            <table class="table-all">
+                <thead>
+                    <tr>
+                        <th>Працівники</th>
+                        <th>Понеділок<br><span>7 груд.</span></th>
+                        <th>Вівторок<br><span>8 груд.</span></th>
+                        <th>Середа<br><span>9 груд.</span></th>
+                        <th>Четвер<br><span>10 груд.</span></th>
+                        <th>П'ятниця<br><span>11 груд.</span></th>
+                        <th>Субота<br><span>12 груд.</span></th>
+                        <th>Неділя<br><span>13 груд.</span></th>
+                    </tr>
+                </thead>
+                <tbody id="schedule-body">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="modal-container-add">
+        <div class="modal">
+            <div class="container-h1">
+                <h1>Додати зміну</h1>
+                <h2>Заповніть усі поля</h2>
+            </div>
+
+
+            <div class="field-group">
+                <p>Працівник</p>
+                <div class="dropdown-text">
+                    <span class="employee-droplist">Оберіть працівника</span>
+                </div>
+                <div class="dropdown-list" id="dropdown-employee">
+                </div>
+            </div>
+
+
+            <div class="data-shift">
+                <div class="field-group">
+                    <p>Дата</p>
+                    <input type="date" id="shift-date"/>
+                </div>
+
+                <div class="field-group">
+                    <p>Зміна</p>
+                    <div class="dropdown-text">
+                        <span>Оберіть зміну</span>
+                    </div>
+                    <div class="dropdown-list">
+                        <div class="dorpdown-list-item">Ранкова(07:00-15:00)</div>
+                        <div class="dorpdown-list-item">Вечірня(14:00-22:00)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-action">
+                <button type="button" class="cancel-bth-shift" id="close-shif-panel">Скасувати</button>
+                <button type="button" class="add-bth-shift">Додати</button>
+            </div>
+        </div>
+    </div>
+<script src="javaScript/script.js"></script>
+</body>
+</html>

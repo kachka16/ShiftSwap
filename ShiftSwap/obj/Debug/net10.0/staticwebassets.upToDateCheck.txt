@@ -1,0 +1,11 @@
+wwwroot\employee.html
+wwwroot\img\exit.png
+wwwroot\index.html
+wwwroot\javaScript\script.js
+wwwroot\css\style.css
+wwwroot\javaScript\employeeJS.js
+D:\Project\ShiftSwap\ShiftSwap\wwwroot\employee.html
+D:\Project\ShiftSwap\ShiftSwap\wwwroot\index.html
+D:\Project\ShiftSwap\ShiftSwap\wwwroot\javaScript\script.js
+D:\Project\ShiftSwap\ShiftSwap\wwwroot\css\style.css
+D:\Project\ShiftSwap\ShiftSwap\wwwroot\javaScript\employeeJS.js

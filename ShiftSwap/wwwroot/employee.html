@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css" />
+    <title>ShiftSwap</title>
+</head>
+<body>
+    <header>
+        <a href="#" class="logo-img">
+            <div class="logo-text">S</div>
+            <span>ShiftSwap</span>
+        </a>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Графік змін</a></li>
+                <li><a href="employee.html">Працівники</a></li>
+                <li><a href="#">Заміни</a></li>
+                <li><a href="#">Історія</a></li>
+            </ul>
+        </nav>
+        <div class="nav-user-panel">
+            <a href="#" class="nav-username">Артем Кравчук - Адміністратор</a>
+            <button type="button" class="btn-exit">
+                <img src="img/exit.png" class="img-exit" />
+            </button>
+        </div>
+    </header>
+    <div class="hero">
+        <div class="title-name-employee">
+            <div class="title-name">Таблиця працівників</div>
+                <button tybe="button" class="Add-employee" id="add-employee">+ Реєстрація працівника</button>
+        </div>
+        <div class="div-table-employee">
+            <table class="table-all-employee">
+                <thead>
+                    <tr>
+                        <th>Працівники</th>
+                        <th id="email">Пошта</th>
+                        <th id="role">Роль</th>
+                        <th id="position">Посада</th>
+                        <th id="avalible">Доступні дні</th>
+                        <th >Компетентність</th>
+                        <th id="action">Дії</th>
+                    </tr>
+                </thead>
+                <tbody id="schedule-body-employee">
+                </tbody>
+            </table>
+        </div>
+    </div>
+<script src="javaScript/employeeJS.js"></script>
+</body>
+</html>

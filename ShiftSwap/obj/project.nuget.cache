@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "p0bzZvH/82c=",
+  "success": true,
+  "projectFilePath": "D:\\Project\\ShiftSwap\\ShiftSwap\\ShiftSwap.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lirod\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.16\\microsoft.data.sqlite.core.10.0.16.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.16\\microsoft.entityframeworkcore.10.0.16.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.16\\microsoft.entityframeworkcore.abstractions.10.0.16.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.16\\microsoft.entityframeworkcore.analyzers.10.0.16.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\microsoft.entityframeworkcore.relational\\10.0.16\\microsoft.entityframeworkcore.relational.10.0.16.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite\\10.0.16\\microsoft.entityframeworkcore.sqlite.10.0.16.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\microsoft.entityframeworkcore.sqlite.core\\10.0.16\\microsoft.entityframeworkcore.sqlite.core.10.0.16.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\microsoft.extensions.dependencymodel\\10.0.16\\microsoft.extensions.dependencymodel.10.0.16.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.14\\sqlitepclraw.bundle_e_sqlite3.2.1.14.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\sqlitepclraw.core\\2.1.14\\sqlitepclraw.core.2.1.14.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.14\\sqlitepclraw.lib.e_sqlite3.2.1.14.nupkg.sha512",
+    "C:\\Users\\lirod\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.14\\sqlitepclraw.provider.e_sqlite3.2.1.14.nupkg.sha512"
+  ],
+  "logs": []
+}
